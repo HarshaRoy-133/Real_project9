@@ -1,0 +1,129 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+}
+
+/* Main App */
+.app {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Heading */
+.heading {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* Error Message */
+.error-box {
+  background: #ff4d4d;
+  color: white;
+  padding: 12px 20px;
+  margin: 0 auto 25px auto;
+  width: fit-content;
+  border-radius: 8px;
+  font-weight: 500;
+  animation: slideDown 0.4s ease;
+}
+
+/* Grid Container */
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Product Card */
+.product-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* Product Image */
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* Product Title */
+.product-card h3 {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+/* Price */
+.price {
+  color: #38bdf8;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* Buttons */
+.product-card button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Add to Cart Button */
+.product-card button:first-of-type {
+  background: #3b82f6;
+  color: white;
+}
+
+.product-card button:first-of-type:hover {
+  background: #2563eb;
+}
+
+/* Buy Now Button */
+.buy-btn {
+  background: #10b981;
+  color: white;
+}
+
+.buy-btn:hover {
+  background: #059669;
+}
+
+/* Animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
